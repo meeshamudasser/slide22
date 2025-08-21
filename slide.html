@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <html>
+        <head>
+            <title>Simple Carousel</title>
+        </head>
+        <body>
+            <h1>My faviroute place</h1>
+            <div class="caruosel-container">
+                <img class="myslides" src="http://picsum.photos/id/1040/800/400" height="300" alt="slide1">
+                <img class="myslides" src="http://picsum.photos/id/1025/800/400" height="300" alt="slide2">
+                <img class="myslides" src="http://picsum.photos/id/1018/800/400" height="300" alt="slide3">
+            </div>
+            <script>
+                var index = 0;
+                function carsouel() {
+                    var i;
+                    var x = document.getElementsByClassName("myslides");
+                    for (i = 0; i < x.lenght;i++) {
+                        x[i].style.display = "none";
+                    }
+                    index++;
+                    if (index > x.lenght) {
+                       index= 1; 
+                    }
+                    x[index - 1].style.display = "blocks";
+                    setTimeout(carousel, 2000);
+                }
+                carousel();
+            </script>
+        </body>
+    </html>
